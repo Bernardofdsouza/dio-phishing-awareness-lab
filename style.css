@@ -1,0 +1,101 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #182d2c;
+  background: #f4f6f3;
+  line-height: 1.6;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+
+.wrap {
+  max-width: 68rem;
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 5vw, 3rem);
+}
+
+.hero {
+  padding-block: clamp(2rem, 6vw, 4.5rem);
+  color: #f4f8ef;
+  background: #153f39;
+  border-bottom: .35rem solid #d5e69f;
+}
+
+.context, .notice { font-weight: 650; }
+.context { color: #d5e69f; margin-top: 0; }
+
+h1, h2, h3, h4 { line-height: 1.15; }
+h1 {
+  font-size: clamp(2.4rem, 7vw, 5rem);
+  letter-spacing: -.045em;
+  margin-block: .35em .25em;
+}
+
+.intro { max-width: 48ch; font-size: 1.125rem; }
+.notice { color: #e4efba; margin-bottom: 0; }
+main { padding-block: 2rem 3rem; }
+h2 { font-size: clamp(1.55rem, 4vw, 2rem); margin: 0; }
+
+.case-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: 1rem;
+  align-items: start;
+  margin-block: 1.5rem;
+}
+
+.panel, .response {
+  padding: clamp(1rem, 3vw, 1.5rem);
+  border: 1px solid #a9bbb6;
+  border-radius: .75rem;
+  background: #fff;
+}
+
+.evidence { background: #fff8e9; border-color: #d7af78; }
+h3 { margin-top: 0; }
+h4, .findings p { margin: 0; }
+.findings p { margin-top: .3rem; }
+.samples, .findings { list-style: none; margin: 0; padding: 0; }
+
+.samples li {
+  display: grid;
+  grid-template-columns: 2.75rem minmax(0, 1fr);
+  gap: .75rem;
+  align-items: center;
+  padding-block: .75rem;
+}
+
+.samples li + li { border-top: 1px solid #ead6b7; }
+
+.number {
+  display: grid;
+  place-items: center;
+  min-height: 2.75rem;
+  border-radius: .4rem;
+  background: #743b12;
+  color: #fff;
+  font-weight: 750;
+}
+
+code { overflow-wrap: anywhere; font-size: .95em; }
+.findings li { padding: .7rem; border-radius: .35rem; }
+.findings li:target { background: #ecf4d7; outline: 2px solid #506f2c; }
+.response { background: #e9f1e9; }
+.response ol { margin-bottom: 0; padding-inline-start: 1.5rem; }
+
+.skip {
+  position: absolute;
+  left: 1rem;
+  top: .5rem;
+  padding: .6rem;
+  background: #fff;
+  color: #153f39;
+  transform: translateY(-150%);
+}
+
+.skip:focus { transform: none; }
+:focus-visible { outline: 3px solid #225ca8; outline-offset: 3px; }
+
+@media (max-width: 48rem) {
+  .case-grid { grid-template-columns: minmax(0, 1fr); }
+}

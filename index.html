@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Phishing Awareness Lab | Caso Estação Ipê</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <header class="hero">
+    <div class="wrap">
+      <p class="context">DIO / Phishing Awareness Lab</p>
+      <h1>Você reconhece<br>um phishing?</h1>
+      <p class="intro">Analise quatro sinais em um suposto aviso da Estação Ipê, uma empresa fictícia. Depois, veja como verificar a mensagem com segurança.</p>
+      <p class="notice">Simulação educativa · Endereços apenas ilustrativos</p>
+    </div>
+  </header>
+
+  <main id="conteudo" class="wrap" tabindex="-1">
+    <section aria-labelledby="caso">
+      <h2 id="caso">O caso Estação Ipê</h2>
+      <p>Você recebe um aviso inesperado sobre sua conta. O domínio esperado no exercício é <code>estacao-ipe.example</code>. Selecione um número para ler a análise correspondente.</p>
+
+      <div class="case-grid">
+        <article class="panel evidence" aria-labelledby="amostra">
+          <h3 id="amostra">Trechos do aviso fictício</h3>
+          <ul class="samples">
+            <li>
+              <a class="number" href="#remetente" aria-label="Sinal 1, remetente">1</a>
+              <div><strong>Remetente exibido</strong><br><code>avisos@central-ipe.invalid</code></div>
+            </li>
+            <li>
+              <a class="number" href="#urgencia" aria-label="Sinal 2, urgência">2</a>
+              <div><strong>Pressão no texto</strong><br>“Prazo de 15 minutos”</div>
+            </li>
+            <li>
+              <a class="number" href="#destino" aria-label="Sinal 3, destino">3</a>
+              <div><strong>Destino indicado</strong><br><code>validacao-conta.invalid</code></div>
+            </li>
+            <li>
+              <a class="number" href="#segredo" aria-label="Sinal 4, pedido de código">4</a>
+              <div><strong>Pedido incomum</strong><br>“Código de verificação da conta”</div>
+            </li>
+          </ul>
+        </article>
+
+        <section class="panel analysis" aria-labelledby="sinais">
+          <h3 id="sinais">Os sinais de alerta</h3>
+          <ol class="findings">
+            <li id="remetente" tabindex="-1"><h4>1. Domínio do remetente diferente</h4><p>Compare o que aparece depois do <code>@</code> com o domínio que você já conhece. O nome exibido pode ser imitado.</p></li>
+            <li id="urgencia" tabindex="-1"><h4>2. Urgência artificial</h4><p>Um prazo muito curto pressiona você a agir antes de verificar. Faça uma pausa e procure um canal oficial.</p></li>
+            <li id="destino" tabindex="-1"><h4>3. Destino inesperado</h4><p>O endereço indicado difere do domínio esperado. Abra o aplicativo oficial ou use um favorito confiável.</p></li>
+            <li id="segredo" tabindex="-1"><h4>4. Pedido de código de verificação</h4><p>Um código de uso único pode autorizar acesso à sua conta. Use-o somente quando você tiver iniciado a ação no serviço oficial.</p></li>
+          </ol>
+        </section>
+      </div>
+    </section>
+
+    <section class="response" aria-labelledby="resposta">
+      <h2 id="resposta">Como agir</h2>
+      <ol>
+        <li>Ignore links, anexos e pedidos de código na mensagem.</li>
+        <li>Confira se o aviso existe no aplicativo ou site oficial que você já usa.</li>
+        <li>Use a opção de denunciar phishing no serviço ou avise a equipe responsável.</li>
+      </ol>
+    </section>
+  </main>
+</body>
+</html>
